@@ -33,7 +33,7 @@ const plans: Plan[] = [
     {
         id: 'premium',
         name: 'Premium',
-        price: 'R$ 99',
+        price: 'R$ 89,90',
         period: '/mês',
         highlighted: true,
         features: [
